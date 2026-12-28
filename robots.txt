@@ -1,4 +1,3 @@
 User-agent: *
-Disallow: /exodus-music/dl/
-Disallow: /dl/
+Allow: /
 Sitemap: https://yarosim.github.io/exodus-music/sitemap.xml
